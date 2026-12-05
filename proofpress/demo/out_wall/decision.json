@@ -1,0 +1,60 @@
+{
+ "field_read": "/workspace/proofpress/demo/out_wall/field_read.json",
+ "evidence_fingerprint": "03a8b09374f191876abb6b91a7081be2227647674cc44a985216d3b47dd05071",
+ "wrong_pairing_rejected": true,
+ "missing_anchor_rejected": true,
+ "decision_at_swap": {
+  "install_id": "PLQ-2026-12-05-0003",
+  "positioning_epoch": 2,
+  "evidence_fingerprint": "03a8b09374f191876abb6b91a7081be2227647674cc44a985216d3b47dd05071",
+  "ruler_usable": false,
+  "promised_value_px": null,
+  "basis": {
+   "both_halves_on_wall": true,
+   "within_permit_tolerance": true,
+   "marks_visible": false,
+   "seam_offset_px": 0
+  },
+  "reasons": [
+   "comparison-mark segment(s) [3] are not visible"
+  ],
+  "old_positioning_valid": true,
+  "invalidated_at": null
+ },
+ "installs": {
+  "PLQ-2026-12-05-0001": {
+   "kind": "single",
+   "positioning_epoch": 1,
+   "positions_valid": true,
+   "installed_at": "2026-12-05T09:30:00",
+   "takedown_at": "2026-12-05T11:30:00",
+   "status": "installed"
+  },
+  "PLQ-2026-12-05-0002": {
+   "kind": "split",
+   "positioning_epoch": 1,
+   "positions_valid": false,
+   "installed_at": "2026-12-05T12:00:00",
+   "takedown_at": "2026-12-05T16:00:00",
+   "status": "swapped"
+  },
+  "PLQ-2026-12-05-0003": {
+   "kind": "split",
+   "positioning_epoch": 2,
+   "positions_valid": false,
+   "installed_at": "2026-12-05T14:00:00",
+   "takedown_at": "2026-12-05T16:00:00",
+   "remount_of": "PLQ-2026-12-05-0002",
+   "status": "dismounted"
+  },
+  "PLQ-2026-12-05-0004": {
+   "kind": "integral",
+   "positioning_epoch": 3,
+   "positions_valid": true,
+   "installed_at": "2026-12-05T16:30:00",
+   "takedown_at": "2026-12-05T18:00:00",
+   "status": "installed",
+   "remount_of": "PLQ-2026-12-05-0003"
+  }
+ }
+}

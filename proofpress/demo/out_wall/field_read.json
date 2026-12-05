@@ -1,0 +1,93 @@
+{
+ "source": "isolated old-code worktree",
+ "runs": {
+  "main": {
+   "runner": "old-code field read",
+   "run_label": "main",
+   "binding_direction": "ltr",
+   "order_matches_manifest": true,
+   "opening": {
+    "left": {
+     "job": "job-117",
+     "edition": 2,
+     "signature": 2,
+     "fold_run": "7ae5788c9e8347aa30835cca301f31922f68f0d7755bcaa4c69e14ebbbbdae56",
+     "position": 10,
+     "run_label": "main"
+    },
+    "right": {
+     "job": "job-117",
+     "edition": 2,
+     "signature": 2,
+     "fold_run": "7ae5788c9e8347aa30835cca301f31922f68f0d7755bcaa4c69e14ebbbbdae56",
+     "position": 11,
+     "run_label": "main"
+    },
+    "left_png": "/workspace/proofpress/demo/out_wall/field_images/main-left-p10.png",
+    "right_png": "/workspace/proofpress/demo/out_wall/field_images/main-right-p11.png",
+    "left_sha256": "37393cfa10ddc22e54b739337419ef67ef6c69f2298cd0f52dafd6b1bcac413e",
+    "right_sha256": "0a752568a3f9ef2cc2bae843ba6f316f32dfb3fa3f9d717ae5e9f593462bda38"
+   },
+   "single": {
+    "prov": {
+     "job": "job-117",
+     "edition": 2,
+     "signature": 1,
+     "fold_run": "60e94a041065fcc456def1cff35f9f452d1e5472126723ae9123326334fac25e",
+     "position": 1,
+     "run_label": "main"
+    },
+    "png": "/workspace/proofpress/demo/out_wall/field_images/main-single-p01.png",
+    "sha256": "00139942e1d90a845e1e55bcc2338be8b6dd11941904be57e54a449910033b40"
+   },
+   "page_dims": {
+    "w": 160,
+    "h": 224
+   }
+  },
+  "other_run": {
+   "runner": "old-code field read",
+   "run_label": "other",
+   "binding_direction": "ltr",
+   "order_matches_manifest": true,
+   "opening": {
+    "left": {
+     "job": "job-117",
+     "edition": 2,
+     "signature": 2,
+     "fold_run": "c0d9c7e3821d64078e27899698066a78b46e82901de896edb022e257ea61ae17",
+     "position": 10,
+     "run_label": "other"
+    },
+    "right": {
+     "job": "job-117",
+     "edition": 2,
+     "signature": 2,
+     "fold_run": "c0d9c7e3821d64078e27899698066a78b46e82901de896edb022e257ea61ae17",
+     "position": 11,
+     "run_label": "other"
+    },
+    "left_png": "/workspace/proofpress/demo/out_wall/field_images/other-left-p10.png",
+    "right_png": "/workspace/proofpress/demo/out_wall/field_images/other-right-p11.png",
+    "left_sha256": "37393cfa10ddc22e54b739337419ef67ef6c69f2298cd0f52dafd6b1bcac413e",
+    "right_sha256": "0a752568a3f9ef2cc2bae843ba6f316f32dfb3fa3f9d717ae5e9f593462bda38"
+   },
+   "single": {
+    "prov": {
+     "job": "job-117",
+     "edition": 2,
+     "signature": 1,
+     "fold_run": "d7c9f6f1786d5ee7ee571c6dcd208a2ca0886b28b6ba5dc85f1a288d9bc82b31",
+     "position": 1,
+     "run_label": "other"
+    },
+    "png": "/workspace/proofpress/demo/out_wall/field_images/other-single-p01.png",
+    "sha256": "00139942e1d90a845e1e55bcc2338be8b6dd11941904be57e54a449910033b40"
+   },
+   "page_dims": {
+    "w": 160,
+    "h": 224
+   }
+  }
+ }
+}
